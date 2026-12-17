@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm test && npm run build:optimized",
+  "outputDirectory": "dist/optimized",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}

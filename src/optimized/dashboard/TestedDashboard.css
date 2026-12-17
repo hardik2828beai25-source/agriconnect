@@ -1,0 +1,28 @@
+/* Only the layout of the new controls. Colours, cards, chips, tabs and the
+   table all come from the existing AgriConnect styles. */
+.market-watch {
+  margin-bottom: 36px;
+}
+
+.market-watch-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.market-watch-controls .search-input {
+  flex: 1 1 220px;
+  width: auto;
+  margin: 0;
+}
+
+.market-watch-sort {
+  padding: 9px 14px;
+  border-radius: 100px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+}

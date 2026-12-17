@@ -1,0 +1,24 @@
+/* min-height stops the footer jumping up while a page loads. The text appears
+   after 150ms, so fast connections never see it flash. */
+.page-loader {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  opacity: 0;
+  animation: page-loader-show 0s linear 0.15s forwards;
+}
+
+.page-loader-compact {
+  min-height: 160px;
+}
+
+.page-loader-icon {
+  font-size: 2rem;
+}
+
+@keyframes page-loader-show {
+  to { opacity: 1; }
+}

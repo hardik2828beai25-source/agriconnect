@@ -1,0 +1,213 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.container.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 72px;
+  /* The bar holds the links plus the counters, theme toggle and profile menu,
+     so it is allowed to be wider than the 1150px page content. */
+  max-width: 1400px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: var(--forest);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.navbar-logo-mark {
+  font-size: 1.4rem;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 6px 2px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.navbar-link:hover,
+.navbar-link.is-active {
+  color: var(--forest);
+  border-bottom-color: var(--wheat);
+}
+
+/* On wide screens the profile menu takes the Login button's place (the menu has
+   a "Login / Register" item). The button is shown again in the mobile menu. */
+.navbar-login {
+  display: none;
+  margin-left: 8px;
+}
+
+.navbar-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.navbar-toggle span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: var(--forest);
+  border-radius: 2px;
+}
+
+@media (max-width: 1259px) {
+  .navbar-toggle {
+    display: flex;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--cream);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 0 24px;
+    border-bottom-width: 0;
+    max-height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: max-height 0.25s ease, visibility 0s linear 0.25s;
+  }
+
+  .navbar-links.is-open {
+    max-height: 640px;
+    padding: 8px 24px 20px;
+    border-bottom-width: 1px;
+    visibility: visible;
+    transition: max-height 0.25s ease;
+  }
+
+  .navbar-link {
+    width: 100%;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .navbar-login {
+    display: block;
+    margin: 14px 0 0 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar-counters {
+    padding: 14px 0 0 0;
+  }
+}
+
+/* Very small phones: keep logo + theme + profile + hamburger on one line */
+@media (max-width: 420px) {
+  .navbar-logo {
+    font-size: 1.1rem;
+  }
+
+  .navbar-actions {
+    gap: 6px;
+  }
+}
+
+/* Wishlist / cart counters (inside the nav, next to the links) */
+.navbar-counters {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.navbar-counter-num {
+  background: var(--green);
+  color: var(--on-accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Right-hand controls: theme toggle, profile menu, hamburger */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.theme-toggle {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.theme-toggle:hover {
+  border-color: var(--field);
+}
+
+/* The cart counter is a button that opens the cart panel */
+.navbar-cart-btn {
+  background: transparent;
+  border: none;
+  padding: 4px 6px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.navbar-cart-btn:hover {
+  background: var(--cream-dim);
+}

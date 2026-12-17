@@ -1,0 +1,29 @@
+.feature-card {
+  padding: 24px;
+}
+
+.feature-icon {
+  font-size: 2.2rem;
+  margin-bottom: 14px;
+}
+
+.feature-title {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.feature-desc {
+  font-size: 0.92rem;
+  margin-bottom: 18px;
+}
+
+.feature-link {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--field);
+}
+
+.feature-link:hover {
+  color: var(--forest);
+}

@@ -1,0 +1,39 @@
+.price-table-wrap {
+  overflow-x: auto;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.price-table th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  background: var(--cream-dim);
+  padding: 14px 20px;
+}
+
+.price-table td {
+  padding: 14px 20px;
+  border-top: 1px solid var(--line);
+}
+
+.price-crop {
+  font-weight: 600;
+  color: var(--forest);
+}
+
+.price-value {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.price-table tbody tr:hover {
+  background: var(--row-hover);
+}

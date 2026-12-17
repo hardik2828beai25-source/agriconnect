@@ -1,0 +1,63 @@
+.hero {
+  background: var(--cream-dim);
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 700px;
+  padding: 56px 20px;
+}
+
+.hero-title {
+  font-size: clamp(1.9rem, 4.5vw, 2.6rem);
+}
+
+.hero-sub {
+  margin: 0 auto 24px auto;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* "Please login" message shown when a visitor clicks Sell Your Crop */
+.login-notice-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 48, 31, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.login-notice {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-notice-icon {
+  font-size: 2.4rem;
+  margin-bottom: 6px;
+}
+
+.login-notice h3 {
+  margin-bottom: 8px;
+}
+
+.login-notice-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}

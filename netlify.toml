@@ -1,0 +1,12 @@
+[build]
+  command = "npm test && npm run build:optimized"
+  publish = "dist/optimized"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# React Router handles every address that is not a real file.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

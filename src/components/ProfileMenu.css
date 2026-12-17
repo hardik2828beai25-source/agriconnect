@@ -1,0 +1,116 @@
+.profile-menu {
+  position: relative;
+}
+
+.profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px 4px 4px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  background: var(--white);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.profile-trigger:hover,
+.profile-trigger[aria-expanded='true'] {
+  border-color: var(--field);
+}
+
+.profile-trigger-name {
+  display: none;
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-caret {
+  display: none;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+/* Wide screens: show the first name + caret next to the avatar */
+@media (min-width: 1340px) {
+  .profile-trigger-name,
+  .profile-caret {
+    display: inline;
+  }
+}
+
+/* Below that, the trigger is just the avatar circle */
+@media (max-width: 1339px) {
+  .profile-trigger {
+    padding: 3px;
+  }
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 200;
+  width: 300px;
+  max-width: calc(100vw - 32px);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px;
+}
+
+.profile-dropdown-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 10px 14px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.profile-dropdown-info {
+  min-width: 0;
+}
+
+.profile-dropdown-info p {
+  margin: 0;
+}
+
+.profile-dropdown-name {
+  font-weight: 600;
+  color: var(--forest);
+  overflow-wrap: anywhere;
+}
+
+.profile-dropdown-email {
+  font-size: 0.78rem;
+  margin-bottom: 4px !important;
+  overflow-wrap: anywhere;
+}
+
+.profile-dropdown-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.profile-dropdown-item:hover {
+  background: var(--cream-dim);
+}
+
+.profile-dropdown-note {
+  margin: 6px 10px 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 0.72rem;
+}

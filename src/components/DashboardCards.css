@@ -1,0 +1,84 @@
+/* StatCard */
+.stat-card {
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-icon {
+  font-size: 1.6rem;
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--forest);
+  margin: 6px 0 2px 0;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* ListingCard */
+.listing-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  margin-bottom: 10px;
+}
+
+.listing-crop {
+  font-weight: 600;
+  margin: 0 0 2px 0;
+  color: var(--forest);
+}
+
+.listing-meta {
+  font-size: 0.82rem;
+  margin: 0;
+  font-family: var(--font-mono);
+}
+
+.badge-pending {
+  background: rgba(217, 164, 65, 0.16);
+  color: var(--soil);
+}
+
+.badge-sold {
+  background: rgba(75, 90, 76, 0.12);
+  color: var(--ink-soft);
+}
+
+/* ActivityCard */
+.activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.activity-card:last-child {
+  border-bottom: none;
+}
+
+.activity-icon {
+  font-size: 1.1rem;
+}
+
+.activity-text {
+  margin: 0 0 2px 0;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.activity-time {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}

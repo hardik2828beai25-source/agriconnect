@@ -1,0 +1,93 @@
+.weather-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.weather-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.weather-location {
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: var(--forest);
+}
+
+.weather-condition {
+  margin: 0;
+  color: var(--text-light);
+}
+
+.weather-temp {
+  font-size: 2.6rem;
+  margin: 0;
+  line-height: 1;
+  color: var(--forest);
+  font-weight: 600;
+}
+
+.weather-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.weather-stat {
+  background: var(--cream-dim);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  text-align: center;
+}
+
+.weather-stat-label {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+
+.weather-stat-value {
+  display: block;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--forest);
+}
+
+.weather-disclaimer {
+  margin: 16px 0 0 0;
+  font-size: 0.72rem;
+  color: var(--text-light);
+}
+
+.forecast-card {
+  text-align: center;
+  padding: 18px 10px;
+}
+
+.forecast-day {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin: 0 0 8px 0;
+}
+
+.forecast-icon {
+  font-size: 1.8rem;
+  margin: 0 0 8px 0;
+}
+
+.forecast-temp {
+  font-weight: 700;
+  color: var(--forest);
+  margin: 0 0 2px 0;
+}
+
+.forecast-condition {
+  font-size: 0.78rem;
+  margin: 0;
+}

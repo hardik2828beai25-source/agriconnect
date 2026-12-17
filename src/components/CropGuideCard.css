@@ -1,0 +1,33 @@
+.guide-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.guide-image {
+  height: 120px;
+  background: var(--cream-dim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.guide-body {
+  padding: 20px;
+}
+
+.guide-body h3 {
+  margin-bottom: 6px;
+}
+
+.guide-season {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--soil);
+  margin-bottom: 10px;
+}
+
+.guide-desc {
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
